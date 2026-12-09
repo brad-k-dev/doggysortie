@@ -26,7 +26,7 @@ header .langs { margin: 24px 0 0; }
 .langs button { font: inherit; font-size: 15px; padding: 8px 16px; border: 0; background: transparent; color: var(--dim); cursor: pointer; }
 .langs button[aria-pressed="true"] { background: var(--gold); color: #2a2340; }
 .back { padding: 6px 14px; background: var(--card); border: 2px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; font-size: 14px; }
-.shots { grid-template-columns: repeat(5, 1fr); gap: 12px; margin: 32px 0; }
+.shots { grid-template-columns: repeat(6, 1fr); gap: 12px; margin: 32px 0; }
 .shots img { width: 100%; border-radius: 18px; box-shadow: 0 6px 0 var(--line); display: block; }
 section { background: var(--card); border: 2px solid var(--line); border-radius: 24px; padding: 22px 22px 10px; margin: 0 0 28px; }
 h2 { font-size: 23px; margin: 0 0 14px; color: var(--gold); }
@@ -35,4 +35,4 @@ p, li { margin: 0 0 10px; }
 ul { padding-left: 20px; }
 .mail, .headline { font-size: 18px; }
 footer { color: var(--dim); font-size: 14px; border-top: 1px solid var(--line); padding: 20px 0 48px; text-align: center; }
-@media (max-width: 640px) { h1 { font-size: 32px; } .shots { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { h1 { font-size: 32px; } .shots { grid-template-columns: repeat(3, 1fr); } }
