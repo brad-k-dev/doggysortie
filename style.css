@@ -19,6 +19,7 @@ h1 { font-size: 42px; margin: 22px 0 6px; color: var(--gold); }
 .sub { color: var(--dim); margin: 0 0 4px; }
 .tagline { font-size: 19px; margin: 10px 0 0; color: var(--sky); }
 .soon { display: inline-block; margin: 18px 0 0; padding: 6px 16px; border: 2px solid var(--gold); border-radius: 999px; color: var(--gold); }
+a.soon { text-decoration: none; }
 .when { color: var(--dim); font-size: 14px; margin: 0 0 20px; }
 .bar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 0 0 28px; }
 .langs { display: inline-flex; border: 2px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--card); }
